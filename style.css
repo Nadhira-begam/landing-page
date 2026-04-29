@@ -1,0 +1,88 @@
+body {
+    margin: 0;
+    font-family: Arial;
+}
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 40px;
+    background: linear-gradient(45deg, #007BFF, #00C6FF);
+    color: white;
+}
+nav ul {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+}
+.hero {
+    height: 90vh;
+    background: url("images/bg.jpg") no-repeat center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.hero-text {
+    background: rgba(0,0,0,0.6);
+    color: white;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+    animation: fadeIn 2s ease-in;
+}
+button {
+    padding: 10px 20px;
+    border: none;
+    background: #00C6FF;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+button:hover {
+    background: #007BFF;
+}
+.features {
+    display: flex;
+    justify-content: space-around;
+    padding: 40px;
+}
+.box {
+    background: #f4f4f4;
+    padding: 20px;
+    width: 25%;
+    text-align: center;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+.box i {
+    font-size: 30px;
+    margin-bottom: 10px;
+    color: #007BFF;
+}
+.box:hover {
+    transform: scale(1.1);
+}
+.about {
+    padding: 40px;
+    text-align: center;
+    background: #eee;
+}
+.cta {
+    padding: 40px;
+    text-align: center;
+    background: linear-gradient(45deg, #007BFF, #00C6FF);
+    color: white;
+}
+footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+@keyframes fadeIn {
+    from {opacity: 0; transform: translateY(20px);}
+    to {opacity: 1; transform: translateY(0);}
+}
